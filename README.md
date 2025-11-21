@@ -151,15 +151,10 @@ A solução aborda temas centrais da Global Solution da FIAP:
 
 Este projeto foi desenvolvido para fins acadêmicos na disciplina Dynamic Programming da FIAP.
 
-## 👨‍💻 Autor
+## 👨‍💻 Autores
 
 Desenvolvido como solução para a disciplina Dynamic Programming - FIAP
 
-## 📞 Contato
-
-Para dúvidas ou sugestões sobre a implementação, consulte os comentários no código e esta documentação.
-
----
-
-**Nota**: Esta solução foi desenvolvida com foco educacional, demonstrando conceitos avançados de programação dinâmica, recursão e memoização aplicados a um problema real de otimização de recursos sociais.
-
+Igor Brunelli Ralo - RM 555035
+Artur Alves Tenca - RM 555171
+Victor Mattenhauer Capp - RM 555753
